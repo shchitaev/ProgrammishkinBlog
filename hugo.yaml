@@ -167,7 +167,7 @@ params:
   dock: "float"
 
   # default color scheme
-  colorScheme: "twitter"
+  colorScheme: "Default"
   themes:
     default:
       name: "Default"
