@@ -144,7 +144,7 @@
     font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);
     font-feature-settings: var(--default-mono-font-feature-settings, normal);
     font-variation-settings: var(--default-mono-font-variation-settings, normal);
-    font-size: 1em;
+    font-size: 1rem;
   }
   small {
     font-size: 80%;

@@ -1,4 +1,4 @@
-baseURL: https://programmishkin.com
+baseURL: https://blog.programmishkin.com
 languageCode: en-US
 defaultContentLanguage: ru
 defaultContentLanguageInSubdir: false
@@ -167,7 +167,7 @@ params:
   dock: "float"
 
   # default color scheme
-  colorScheme: "default"
+  colorScheme: "twitter"
   themes:
     default:
       name: "Default"
